@@ -1,8 +1,5 @@
 import mongoose from "mongoose";
 
-const mongoDBURL =
-  "mongodb+srv://tkxelproject:rNyngRpTGvcUG5GR@tkxel.wcr5xzo.mongodb.net/tkxel?retryWrites=true&w=majority";
-
 const sectorSchema = new mongoose.Schema({
   name: {
     type: String,
@@ -29,7 +26,6 @@ const userSchema = new mongoose.Schema({
 });
 
 const Sector = mongoose.model("Sector", sectorSchema);
-
 const User = mongoose.model("User", userSchema);
 
-export { Sector, User, mongoDBURL };
+export { Sector, User };
