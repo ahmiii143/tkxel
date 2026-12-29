@@ -1,7 +1,7 @@
-// tkxelproject;
-// rNyngRpTGvcUG5GR;
+export const PORT = Number(process.env.PORT) || 5555;
 
-export const PORT = 5555;
+export const mongoDBURL = process.env.MONGODB_URL;
 
-// export const mongoDBURL =
-//   "mongodb+srv://tkxelproject:rNyngRpTGvcUG5GR@tkxel.wcr5xzo.mongodb.net/tkxel?retryWrites=true&w=majority";
+if (!mongoDBURL) {
+  throw new Error("MONGODB_URL environment variable is required");
+}
